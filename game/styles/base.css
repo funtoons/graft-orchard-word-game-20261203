@@ -1,0 +1,40 @@
+/* Base palette and typography: deep green, cream, coral, amber. */
+:root {
+  --green-950: #0d2b1a;
+  --green-900: #123a22;
+  --green-700: #1e5c38;
+  --green-500: #2e7d4f;
+  --green-300: #57b877;
+  --cream: #fff7e6;
+  --cream-dim: #f3e7cd;
+  --ink: #1c2b1e;
+  --coral: #ff8a5c;
+  --coral-dark: #e86a3a;
+  --amber: #ffc94d;
+  --red: #d64545;
+  --radius: 16px;
+  --shadow: 0 10px 28px rgba(0, 0, 0, 0.35);
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+html, body { height: 100%; }
+
+body {
+  font-family: "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+  background:
+    radial-gradient(1100px 520px at 85% -10%, rgba(255, 201, 77, 0.22), transparent 60%),
+    radial-gradient(900px 600px at -10% 110%, rgba(87, 184, 119, 0.25), transparent 60%),
+    linear-gradient(160deg, var(--green-950), var(--green-900) 55%, #17452a);
+  color: var(--cream);
+  overflow-x: hidden;
+}
+
+button { font: inherit; cursor: pointer; }
+button:focus-visible, input:focus-visible {
+  outline: 3px solid var(--amber);
+  outline-offset: 2px;
+}
+button:disabled { cursor: not-allowed; opacity: 0.55; }
+
+h1, h2, h3 { line-height: 1.12; }
